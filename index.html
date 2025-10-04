@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samira Portfolio</title>
+  <link rel="stylesheet" href="/stayles/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Amiri Quran' rel='stylesheet'>
+
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-line"></div>
+      <div class="sidebar-icons">
+        <a href="https://github.com/samraa77"  title="GitHub"><img src="/images/Github (1).png" alt=""></a>
+        <a href="https://www.linkedin.com/in/samira-el-hassani-4b3962286" title="Linkdin"><img src="/images/Linkedin (1).png" alt="" ></a>
+        <a href="mailto:samiirahassanii11@email.com" ><img src="/images/Email.png" alt=""></a>
+      </div>
+  </aside>
+
+  <header>
+    <nav>
+        <a href="#" class="logo">SaM</a>
+        <input type="checkbox" id="mobile-menu-toggle">
+            <label for="mobile-menu-toggle" class="mobile-menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        <ul class="nav-links">
+            <li><a href="#home" data-lang-key="home"><span data-lang-key="navLettreHome">H</span>ome</a></li>
+            <li><a href="#works" data-lang-key="works"><span data-lang-key="navLettreWorks">W</span>orks</a></li>
+            <li><a href="#skills" data-lang-key="skills"><span data-lang-key="navLettreSkills">S</span>kills</a></li>
+            <li><a href="#about-me" data-lang-key="aboutMe"><span data-lang-key="navLettreAmout">A</span>bout Me</a></li>
+            <li><a href="#contacts" data-lang-key="contacts"><span data-lang-key="navLettreContacts">C</span>ontacts</a></li>
+        </ul>
+        <div class="nav-actions">
+              <select id="language-selector">
+                    <option value="en">EN</option>
+                    <option value="fr">FR</option>
+                </select>
+            <div class="mobile-social-icons">
+                   <a href="https://github.com/samraa77"  title="GitHub"><img src="/images/Github (1).png" alt=""></a>
+                  <a href="https://www.linkedin.com/in/samira-el-hassani-4b3962286" title="Linkdin"><img src="/images/Linkedin (1).png" alt="" ></a>
+                  <a href="mailto:samiirahassanii11@email.com" ><img src="/images/Email.png" alt=""></a>
+                </div>
+        </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <article class="intro-text">
+        <h1>
+          Samira El Hassani <br> <small> <i>|<span> Web Designer & Developer </span>| <br> | <span> Fullstack - Frontend & Backend </span>|
+        </h1>
+        <a href="#contacts" class="btn">Contact me !!</a>
+        <a href="cvHTML.html" download class="btn">📄 Download CV</a>
+      </article>
+      <figure class="hero-image">
+        <img src="/images/WhatsApp_Image_2025-09-28_at_15.27.51_86bc6bb1-removebg-preview.png" alt="Masked figure in hoodie" />
+      </figure>
+    </section>
+      <!-- Conteneur principal de la citation -->
+    <article class="quote-container">
+        <!-- Bloc de la citation avec bordure séparée -->
+        <blockquote class="quote-text">
+            <p>وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ</p>
+        </blockquote>
+        
+        <!-- Bloc de l'auteur avec bordure séparée -->
+        <footer class="quote-author">
+            <p>- [ الضحى: 5] - القرآن الكريم</p>
+        </footer>
+    </article>
+    <section class="projects-section" id="works">
+        <header class="section-header">
+            <h2 class="section-title"><span>#</span>Projects</h2>
+            <a href="/pages/projrct.html"class="view-all">View all →</a>
+        </header>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-image">
+                    <span class="project-badge">Featured</span>
+                    <div class="project-logo">ChertNodes</div>
+                </div>
+                <div class="project-info">
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>SCSS</span>
+                        <span>Python</span>
+                        <span>Flask</span>
+                    </div>
+                    <h3 class="project-title">ChertNodes</h3>
+                    <p class="project-description">Minecraft servers hosting</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live ↔</a>
+                        <a href="#" class="project-link">Cached ≥</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">
+                    <div class="icon-lock"></div>
+                    <div class="project-logo">PROTECTX</div>
+                </div>
+                <div class="project-info">
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>Express</span>
+                        <span>Discord.js</span>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>SCSS</span>
+                        <span>Python</span>
+                        <span>Flask</span>
+                    </div>
+                    <h3 class="project-title">ProtectX</h3>
+                    <p class="project-description">Discord anti-crash bot</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live ↔</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-image">
+                    <div class="project-logo">Kahoot Answers</div>
+                </div>
+                <div class="project-info">
+                    <div class="tech-stack">
+                        <span>CSS</span>
+                        <span>Express</span>
+                        <span>Node.js</span>
+                    </div>
+                    <h3 class="project-title">Kahoot Answers Viewer</h3>
+                    <p class="project-description">Get answers to your kahoot quiz</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live ↔</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="skills-section" id="skills">
+        <header class="section-header">
+          <h2 class="section-title"><span>#</span>Skills</h2>
+          <a href="/pages/about&skills.html" class="view-all">View all →</a>
+        </header>
+
+        <div class="decorative-elements">
+          <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Group%2036-M3jMV7dWrf72c4xomhlMpAIhG7e0gW.png" alt="Decorative elements">
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-info">
+              <h3>Languages</h3>
+              <div class="tech-stack">
+                <span>TypeScript</span>
+                <span>Lua</span>
+                <span>Python</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-info">
+              <h3>Databases</h3>
+              <div class="tech-stack">
+                <span>SQLite</span>
+                <span>PostgreSQL</span>
+                <span>Mongo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-info">
+              <h3>Tools</h3>
+              <div class="tech-stack">
+                <span>VSCode</span>
+                <span>Neovim</span>
+                <span>Linux</span>
+                <span>Figma</span>
+                <span>XFCE</span>
+                <span>Arch</span>
+                <span>Git</span>
+                <span>Font Awesome</span>
+              </div>
+            </div>
+          </article>
+                                      
+          <article class="skill-card frameworks">
+            <div class="skill-info">
+              <h3>Other</h3>
+              <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>EJS</span>
+                <span>SCSS</span>
+                <span>REST</span>
+                <span>Ninja</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card frameworks-card">
+            <div class="skill-info">
+              <h3>Frameworks</h3>
+              <div class="tech-stack">
+                <span>React</span>
+                <span>Vue</span>
+                <span>Dismake</span>
+                <span>Discord.js</span>
+                <span>Flask</span>
+                <span>Express.js</span>
+              </div>
+            </div>
+          </article>
+        </div>
+    </section>
+
+    <section class="about-section" id="about-me">
+          <header class="section-header">
+              <h2 class="section-title"><span>#</span>About-me</h2>
+              <a href="/pages/about&skills.html" class="read-more">Read-more</a>
+            </header>
+          <div class="about-content">
+            <div class="about-text">
+              <p>I’m a fullstack web developer based in Salé, Morocco. Passionate about coding, I build modern, responsive websites using technologies like React and Laravel. </p>
+              <p>Currently seeking a professional opportunity to grow and contribute.</p>
+                </p> 
+            </div>
+            <img src="/images/WhatsApp_Image_2025-09-28_at_15.27.51_86bc6bb1-removebg-preview.png" alt="Developer illustration">
+          </div>
+    </section>
+
+    <section id="contacts" class="contacts-section">
+        <div class="section-header">
+                  <h2 class="section-title">
+                      <span class="hash">#</span>Contacts
+                  </h2>
+              </div>                           
+                  
+              <div class="container">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="title" name="title" placeholder="Title" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Message" rows="6" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Send</button>
+                </form>
+            </div>
+
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-copyright">
+      <p>© Copyright 2025, Made by Samira El Hassani </p>
+    </div>
+  </footer>
+    <script src="/js/language.js"></script>
+
+ <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const body = document.body;
+
+        // Create backdrop element
+        const backdrop = document.createElement('div');
+        backdrop.className = 'mobile-menu-backdrop';
+        document.body.appendChild(backdrop);
+
+        menuToggle.addEventListener('change', function() {
+            if (this.checked) {
+                // Menu is opening
+                body.classList.add('menu-open');
+            } else {
+                // Menu is closing
+                body.classList.remove('menu-open');
+            }
+        });
+
+        // Close menu when clicking backdrop
+        backdrop.addEventListener('click', () => {
+            menuToggle.checked = false;
+            body.classList.remove('menu-open');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.checked = false;
+                body.classList.remove('menu-open');
+            });
+        });
+    </script>
+
+</body>
+</html>
